@@ -50,7 +50,7 @@ Architecting Scalable SaaS, FinTech AI & Digital Solutions — Web, Mobile & AI<
 
 ## 👋 About Me
 
-I'm **Mukitu Islam Nishat**, a Computer Science & Engineering student at **North Bengal International University (NBIU)** and a full-stack product builder working across **Web, Mobile, and Applied AI/ML**.
+I'm **Mukitu Islam Nishat**, a Computer Science & Engineering student and a full-stack product builder working across **Web, Mobile, and Applied AI/ML**.
 
 As the **Founder of [MukiSoft Technology](https://mukisoft.tech)** and **Owner of [SkillProof](https://skillproof.top)**, I don't just write code — I **architect, ship, and scale production-grade digital products end-to-end**, from concept to live platforms with real users. Recently, I led **Team Asteroid Avengers** to earn **Global Nominee** recognition at the **2026 NASA International Space Apps Challenge**.
 
@@ -59,7 +59,7 @@ As the **Founder of [MukiSoft Technology](https://mukisoft.tech)** and **Owner o
 - 📈 **Creator** — **[MukiSoft Stock AI](https://stock.mukisoft.tech)** (AI & technical-indicator-driven stock analysis engine)
 - 🎯 **Founder & Owner** — **[SkillProof](https://skillproof.top)** (Skill verification & structured learning roadmaps)
 - 💻 **Full Stack & AI/ML Engineer** — MERN Stack, Next.js, TypeScript, Python & Flutter
-- 🎓 **B.Sc. in CSE** — North Bengal International University
+- 🎓 **B.Sc. in Computer Science & Engineering**
 
 ---
 
@@ -69,7 +69,7 @@ As the **Founder of [MukiSoft Technology](https://mukisoft.tech)** and **Owner o
 |---|---|---|
 | ![MukiSoft Stock AI](https://img.shields.io/badge/MukiSoft_Stock_AI-FinTech%20ML-10B981?style=flat-square&logo=python) | [stock.mukisoft.tech](https://stock.mukisoft.tech) | ML & technical-indicator-driven stock analysis and market insight engine for DSE & CSE equities |
 | ![SkillProof](https://img.shields.io/badge/SkillProof-EdTech%20SaaS-58A6FF?style=flat-square&logo=readthedocs) | [skillproof.top](https://skillproof.top) | Skill-verification & day-by-day structured learning roadmap platform with a full curriculum admin engine |
-| ![MukiSoft Assist](https://img.shields.io/badge/MukiSoft_Assist-Career%20%26%20Digital%20Services-0284C7?style=flat-square&logo=vercel) | [mukisoft.tech](https://mukisoft.tech) | Dedicated service arm under MukiSoft Technology offering ATS-friendly CV formatting, cover letters & digital assistance |
+| ![MukiSoft Assist](https://img.shields.io/badge/MukiSoft_Assist-Career%20%26%20Digital%20Services-0284C7?style=flat-square&logo=vercel) | [service.mukisoft.tech](https://service.mukisoft.tech) | Dedicated service arm under MukiSoft Technology offering ATS-friendly CV formatting, cover letters & digital assistance |
 
 ---
 
